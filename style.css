@@ -14,7 +14,7 @@ main{overflow-x:clip}
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .bar,.controls,.actions,nav,.logo,.pager{display:flex;align-items:center}
 .bar{height:72px;justify-content:space-between}
-.logo{font:800 24px "Plus Jakarta Sans",Arial;letter-spacing:-1px}
+.logo{font:400 23px Shojumaru,Fraunces,serif;letter-spacing:1px;gap:10px;line-height:1}.logo img{width:38px;height:38px;flex:none;transition:transform .6s}.logo:hover img{transform:rotate(-12deg)}.logo span{font:800 .5em "Plus Jakarta Sans",Arial;letter-spacing:.38em;margin-left:-2px}
 .logo span,em{color:var(--gold)}
 .logo i{width:26px;height:30px;clip-path:polygon(50% 0,68% 32%,100% 50%,68% 68%,50% 100%,32% 68%,0 50%,32% 32%);background:linear-gradient(110deg,#bc7917,#ffca57 50%,#c47d12 51%);margin-right:8px;animation:spin 9s linear infinite}
 nav{gap:30px}
@@ -74,8 +74,9 @@ figcaption{position:absolute;top:22px;left:22px;z-index:2;background:#06110dcc;b
 figure .nun{left:-70px;bottom:-40px;z-index:3;filter:drop-shadow(0 12px 18px #0009)}
 
 /* ticker */
-.ticker{background:#f2b649;color:#1a1205;overflow:hidden;white-space:nowrap;border-block:1px solid #c97f24;font:400 15px Shojumaru,Fraunces,serif;letter-spacing:2px}
-.ticker div{display:inline-flex;animation:drift 38s linear infinite;padding:12px 0}
+.ticker{position:relative;color:#173326;overflow:hidden;white-space:nowrap;font:400 15px Shojumaru,Fraunces,serif;letter-spacing:2px;border-block:8px solid #0e2a20;border-image:repeating-linear-gradient(90deg,#0e2a20 0 14px,#1d4a39 14px 16px,#0e2a20 16px 30px,#a8690f 30px 32px) 8 0;background:repeating-linear-gradient(90deg,rgba(60,48,10,.13) 0 1px,transparent 1px 3px,rgba(255,250,215,.22) 3px 4px,transparent 4px 5px),repeating-linear-gradient(0deg,transparent 0 14px,rgba(70,55,15,.16) 14px 15px),linear-gradient(#dfd29c,#cdbd82 55%,#c2b075);box-shadow:inset 0 2px 3px rgba(0,0,0,.18),inset 0 -2px 3px rgba(0,0,0,.18)}
+.ticker::before,.ticker::after{content:'';position:absolute;left:0;right:0;height:1px;background:#d9a54a;opacity:.7}.ticker::before{top:0}.ticker::after{bottom:0}
+.ticker div{display:inline-flex;animation:drift 38s linear infinite;padding:12px 0;text-shadow:0 1px 0 rgba(255,250,220,.45)}
 .ticker span{display:inline-flex;align-items:center;gap:22px;padding-right:22px}
 .ticker svg{width:10px;height:22px}
 
