@@ -194,3 +194,6 @@ footer button{color:#f4eedc}
 .feat{list-style:none;padding:0;margin:6px 0 22px}.feat li{position:relative;padding-left:30px;margin:9px 0;color:#e9e2cc;font-size:16px;line-height:1.5}
 .feat li:before{content:"";position:absolute;left:4px;top:7px;width:12px;height:12px;border-radius:3px;background:#f2b649;transform:rotate(45deg)}
 #book aside.pay{color:#c9d4c8}
+.qcta{display:block;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);color:#ffe2a7}
+.qcta .link{display:inline-block;padding:2px 0}
+@media(min-width:781px) and (max-width:900px){nav{gap:14px;font-size:14px}.logo span{display:none}}
